@@ -294,7 +294,7 @@ function blockHTML(p, b) {
     case 'one': return `<div class="b b-one">${fig(b.img)}</div>`;
     case 'bleed': return `<div class="b b-bleed">${fig(b.img)}</div>`;
     case 'pair': return `<div class="b b-pair">${b.imgs.map(fig).join('')}</div>`;
-    case 'trio': return `<div class="b b-trio">${b.imgs.map(fig).join('')}</div>`;
+    case 'trio': return `<div class="b b-trio">${b.imgs.map((k, i) => b.caps ? `<div class="cap-item">${fig(k)}<p class="cap">${esc(tx(b.caps[i]))}</p></div>` : fig(k)).join('')}</div>`;
     case 'stagger': return `<div class="b b-stagger">${b.imgs.map(fig).join('')}</div>`;
     case 'offset': return `<div class="b b-offset">${b.imgs.map(fig).join('')}</div>`;
     case 'asym': return `<div class="b b-asym ${b.flip ? 'flip' : ''}">${fig(b.a)}${fig(b.b)}</div>`;

@@ -137,7 +137,17 @@ const IMGS = {
  "lg-08": "assets/img/lg-08.webp",
  "lg-09": "assets/img/lg-09.webp",
  "lg-11": "assets/img/lg-11.webp",
- "lg-14": "assets/img/lg-14.webp"
+ "lg-14": "assets/img/lg-14.webp",
+ "uz-thumb": "assets/img/uz-thumb.webp",
+ "uz-cover": "assets/img/uz-cover.webp",
+ "uz-yt": "assets/img/uz-yt.webp",
+ "uz-view": "assets/img/uz-view.webp",
+ "uz-building": "assets/img/uz-building.webp",
+ "uz-corner": "assets/img/uz-corner.webp",
+ "uz-hoarding": "assets/img/uz-hoarding.webp",
+ "uz-p1": "assets/img/uz-p1.webp",
+ "uz-p2": "assets/img/uz-p2.webp",
+ "uz-p3": "assets/img/uz-p3.webp"
 };
 
 const VIDS = {
@@ -345,10 +355,25 @@ const VIDS = {
   "u": "assets/video/lg-assemble.mp4",
   "w": 900,
   "h": 900
+ },
+ "uz-kamp": {
+  "u": "assets/video/uz-kamp.mp4",
+  "w": 1400,
+  "h": 630
+ },
+ "uz-kosu": {
+  "u": "assets/video/uz-kosu.mp4",
+  "w": 700,
+  "h": 314
+ },
+ "uz-ates": {
+  "u": "assets/video/uz-ates.mp4",
+  "w": 700,
+  "h": 700
  }
 };
 
-const AR = {"c-maximum": 1.2785, "c-miles": 1.2785, "c-btc-identity": 1.2785, "c-thy": 1.2785, "c-hep": 1.2785, "c-hayat": 1.2785, "c-esra-kurye": 1.2785, "c-esra-yeni": 1.2785, "c-little": 1.2785, "barbie-1": 1.1917, "barbie-2": 1.1917, "barbie-3": 1.1917, "barbie-p1": 0.6859, "barbie-p2": 0.6859, "barbie-p3": 0.6859, "yt-us": 1.7771, "yt-asli": 1.7778, "yt-hisse2": 1.7771, "yt-kripto": 1.7771, "yt-tff": 1.7771, "yt-pizza": 1.7771, "yt-milli": 1.7771, "yhumb": 1.25, "lg-thumb": 1.25, "kr-thumb": 1.25, "hs-thumb": 1.2415, "sok-thumb": 1.25, "yt-sok1": 2.0036, "yt-sok2": 2.1695, "yt-detective": 1.7771, "milli-cover": 1.7766, "asli-thumb": 1.25, "hisse2-1": 1.7778, "hisse2-2": 1.7778, "hisse2-3": 1.7778, "hisse2-4": 1.7778, "asli-1": 1.7778, "asli-2": 1.7778, "asli-3": 1.7778, "asli-4": 1.9124, "fire-1": 1.9512, "fire-2": 1.875, "fire-3": 1.875, "fire-4": 1.7778, "ul-thumb": 1.25, "ul-01": 1.6151, "ul-02": 1.6151, "ul-03": 1.6151, "ul-04": 1.6151, "ul-05": 1.6151, "ul-06": 1.6151, "ul-07": 1.6151, "ul-08": 1.6151, "ul-09": 1.6151, "ul-10": 1.6151, "ul-11": 1.6151, "ul-12": 1.6151, "en-thumb": 1.25, "en-22": 1.7778, "en-kapak": 1.7778, "en-2024": 1.7778, "en-stake": 1.7778, "en-history": 1.7778, "en-highl": 1.7778, "en-fin": 1.7778, "en-toc": 1.7778, "en-palette": 1.7778, "en-type": 1.7778, "mx-m1": 1.5007, "mx-m2": 1.3333, "mx-m3": 1.3333, "mx-m4": 1.3333, "mx-m5": 1.7778, "mx-m6": 1.7778, "mx-m7": 0.6667, "mx-m8": 0.9401, "mx-m9": 0.7306, "mx-m10": 2.5135, "mx-m11": 2.0408, "kr-m2": 1.5007, "kr-m3": 1.3333, "kr-m4": 1.3333, "kr-m5": 1.3333, "kr-m6": 1.7778, "kr-hoard": 2.0408, "mi-yatay": 1.7766, "mi-dikey": 0.7199, "mi-billboard": 1.7778, "mi-inflight": 2.1341, "mi-bento": 1.0, "mi-afrika": 0.7201, "mi-asya": 0.7201, "mi-avrupa": 0.7201, "mi-avustralya": 0.7201, "mi-guney": 0.7201, "mi-kuzey": 0.7201, "ms-thumb": 1.2415, "sok-barbie-thumb": 1.2415, "mt-cover": 1.2415, "mt-kapak2": 1.7766, "mt-c1": 1.0, "mt-c2": 1.0, "mt-c3": 1.0, "yt-maldives": 1.7778, "sutas-thumb": 1.2415, "yt-sutas": 1.7778, "hs-1": 1.7778, "hs-2": 1.3333, "hs-3": 1.7778, "hp-k1": 1.7316, "hp-k2": 1.7316, "hp-k3": 1.7316, "ek-banner": 4.7244, "ek-mock": 1.3333, "ey-1": 1.7778, "ey-m1": 1.3333, "ey-m2": 1.3333, "ey-banner": 4.7244, "yt-thy": 1.8182, "yt-hep": 1.7778, "yt-eyeni": 1.7778, "yt-ekurye": 1.7778, "yt-hayat": 1.6861, "mi-poster": 1.7778, "yt-miles": 1.7778, "pc-thumb": 1.5, "pc-gorsel": 1.5007, "pc-kv1": 1.7771, "pc-kv2": 1.7771, "pc-kv3": 1.7771, "pc-ab1": 1.7771, "pc-ab2": 1.7771, "pc-story": 0.5624, "pc-story1": 0.5624, "pc-case4": 1.7778, "pc-case5": 1.7778, "pc-case6": 1.7778, "pc-case7": 1.5209, "kk-dikey": 0.72, "kk-yatay": 1.7766, "kk-thumb": 1.3716, "lg-01": 1.0, "lg-02": 1.0, "lg-03": 1.0, "lg-04": 1.0, "lg-05": 1.0, "lg-06": 1.0, "lg-07": 1.0, "lg-08": 1.0, "lg-09": 1.0, "lg-10": 1.0, "lg-11": 1.0, "lg-12": 1.0, "lg-13": 1.0, "lg-14": 1.0, "mx-case": 1.7778, "mx-logo": 3.0332, "mx-2d": 1.0, "mx-3d": 1.0, "mx-layout": 1.7778, "mx-photo": 2.7468, "mx-color": 2.1333, "mx-font": 1.7778, "kr-intro": 2.397, "kr-logo": 3.8323, "kr-2d": 1.0, "kr-color": 2.3358, "kr-layouts": 1.7778, "kr-font": 2.56, "kr-phone": 1.0, "as-g1": 1.7778, "as-g2": 1.7778, "as-g3": 1.7778, "as-g4": 1.7778, "as-g5": 2.56, "pc-logo4": 2.1333, "mi-loop": 2.4024, "mi-film": 1.7778, "en-loop": 2.3324, "ul-loop": 2.3324, "bb-loop": 2.3324, "hs-g1": 1.7804, "hs-g2": 1.7767, "hp-g1": 2.1739, "hp-g2": 2.1739, "hp-g3": 2.1739, "ek-g1": 1.776, "ek-g2": 1.776, "ey-g1": 1.7778, "ey-g2": 1.7778, "th-g1": 3.8462, "th-g2": 3.8462, "pc-color3": 1.7778, "pc-font2": 1.7778, "pc-icons": 1.7778, "lg-assemble": 1.0};
+const AR = {"c-maximum": 1.2785, "c-miles": 1.2785, "c-btc-identity": 1.2785, "c-thy": 1.2785, "c-hep": 1.2785, "c-hayat": 1.2785, "c-esra-kurye": 1.2785, "c-esra-yeni": 1.2785, "c-little": 1.2785, "barbie-1": 1.1917, "barbie-2": 1.1917, "barbie-3": 1.1917, "barbie-p1": 0.6859, "barbie-p2": 0.6859, "barbie-p3": 0.6859, "yt-us": 1.7771, "yt-asli": 1.7778, "yt-hisse2": 1.7771, "yt-kripto": 1.7771, "yt-tff": 1.7771, "yt-pizza": 1.7771, "yt-milli": 1.7771, "yhumb": 1.25, "lg-thumb": 1.25, "kr-thumb": 1.25, "hs-thumb": 1.2415, "sok-thumb": 1.25, "yt-sok1": 2.0036, "yt-sok2": 2.1695, "yt-detective": 1.7771, "milli-cover": 1.7766, "asli-thumb": 1.25, "hisse2-1": 1.7778, "hisse2-2": 1.7778, "hisse2-3": 1.7778, "hisse2-4": 1.7778, "asli-1": 1.7778, "asli-2": 1.7778, "asli-3": 1.7778, "asli-4": 1.9124, "fire-1": 1.9512, "fire-2": 1.875, "fire-3": 1.875, "fire-4": 1.7778, "ul-thumb": 1.25, "ul-01": 1.6151, "ul-02": 1.6151, "ul-03": 1.6151, "ul-04": 1.6151, "ul-05": 1.6151, "ul-06": 1.6151, "ul-07": 1.6151, "ul-08": 1.6151, "ul-09": 1.6151, "ul-10": 1.6151, "ul-11": 1.6151, "ul-12": 1.6151, "en-thumb": 1.25, "en-22": 1.7778, "en-kapak": 1.7778, "en-2024": 1.7778, "en-stake": 1.7778, "en-history": 1.7778, "en-highl": 1.7778, "en-fin": 1.7778, "en-toc": 1.7778, "en-palette": 1.7778, "en-type": 1.7778, "mx-m1": 1.5007, "mx-m2": 1.3333, "mx-m3": 1.3333, "mx-m4": 1.3333, "mx-m5": 1.7778, "mx-m6": 1.7778, "mx-m7": 0.6667, "mx-m8": 0.9401, "mx-m9": 0.7306, "mx-m10": 2.5135, "mx-m11": 2.0408, "kr-m2": 1.5007, "kr-m3": 1.3333, "kr-m4": 1.3333, "kr-m5": 1.3333, "kr-m6": 1.7778, "kr-hoard": 2.0408, "mi-yatay": 1.7766, "mi-dikey": 0.7199, "mi-billboard": 1.7778, "mi-inflight": 2.1341, "mi-bento": 1.0, "mi-afrika": 0.7201, "mi-asya": 0.7201, "mi-avrupa": 0.7201, "mi-avustralya": 0.7201, "mi-guney": 0.7201, "mi-kuzey": 0.7201, "ms-thumb": 1.2415, "sok-barbie-thumb": 1.2415, "mt-cover": 1.2415, "mt-kapak2": 1.7766, "mt-c1": 1.0, "mt-c2": 1.0, "mt-c3": 1.0, "yt-maldives": 1.7778, "sutas-thumb": 1.2415, "yt-sutas": 1.7778, "hs-1": 1.7778, "hs-2": 1.3333, "hs-3": 1.7778, "hp-k1": 1.7316, "hp-k2": 1.7316, "hp-k3": 1.7316, "ek-banner": 4.7244, "ek-mock": 1.3333, "ey-1": 1.7778, "ey-m1": 1.3333, "ey-m2": 1.3333, "ey-banner": 4.7244, "yt-thy": 1.8182, "yt-hep": 1.7778, "yt-eyeni": 1.7778, "yt-ekurye": 1.7778, "yt-hayat": 1.6861, "mi-poster": 1.7778, "yt-miles": 1.7778, "pc-thumb": 1.5, "pc-gorsel": 1.5007, "pc-kv1": 1.7771, "pc-kv2": 1.7771, "pc-kv3": 1.7771, "pc-ab1": 1.7771, "pc-ab2": 1.7771, "pc-story": 0.5624, "pc-story1": 0.5624, "pc-case4": 1.7778, "pc-case5": 1.7778, "pc-case6": 1.7778, "pc-case7": 1.5209, "kk-dikey": 0.72, "kk-yatay": 1.7766, "kk-thumb": 1.3716, "lg-01": 1.0, "lg-02": 1.0, "lg-03": 1.0, "lg-04": 1.0, "lg-05": 1.0, "lg-06": 1.0, "lg-07": 1.0, "lg-08": 1.0, "lg-09": 1.0, "lg-10": 1.0, "lg-11": 1.0, "lg-12": 1.0, "lg-13": 1.0, "lg-14": 1.0, "mx-case": 1.7778, "mx-logo": 3.0332, "mx-2d": 1.0, "mx-3d": 1.0, "mx-layout": 1.7778, "mx-photo": 2.7468, "mx-color": 2.1333, "mx-font": 1.7778, "kr-intro": 2.397, "kr-logo": 3.8323, "kr-2d": 1.0, "kr-color": 2.3358, "kr-layouts": 1.7778, "kr-font": 2.56, "kr-phone": 1.0, "as-g1": 1.7778, "as-g2": 1.7778, "as-g3": 1.7778, "as-g4": 1.7778, "as-g5": 2.56, "pc-logo4": 2.1333, "mi-loop": 2.4024, "mi-film": 1.7778, "en-loop": 2.3324, "ul-loop": 2.3324, "bb-loop": 2.3324, "hs-g1": 1.7804, "hs-g2": 1.7767, "hp-g1": 2.1739, "hp-g2": 2.1739, "hp-g3": 2.1739, "ek-g1": 1.776, "ek-g2": 1.776, "ey-g1": 1.7778, "ey-g2": 1.7778, "th-g1": 3.8462, "th-g2": 3.8462, "pc-color3": 1.7778, "pc-font2": 1.7778, "pc-icons": 1.7778, "lg-assemble": 1.0, "uz-thumb": 1.2785, "uz-cover": 2.0, "uz-view": 1.5, "uz-building": 1.3333, "uz-corner": 1.3333, "uz-hoarding": 2.0408, "uz-p1": 0.8828, "uz-p2": 0.8828, "uz-p3": 0.8828, "uz-kamp": 2.2222, "uz-kosu": 2.2293, "uz-ates": 1.0};
 
 const PROJECTS = [
  {
@@ -1490,6 +1515,253 @@ const PROJECTS = [
   "alts": {},
   "layout": "story",
   "preview": "th-g1"
+ },
+ {
+  "slug": "btcturk-hisse-uzaylilar-bile-duymus",
+  "cover": "uz-thumb",
+  "title": "BtcTurk | Hisse — Uzaylılar Bile Duymuş",
+  "upper": "BTCTURK | HİSSE — UZAYLILAR BİLE DUYMUŞ",
+  "client": "BtcTurk | Hisse",
+  "tagline": {
+   "en": "Even the aliens heard about the $0.50 commission",
+   "tr": "0,50 $ komisyonu uzaylılar bile duymuş"
+  },
+  "heading": {
+   "en": "Even the aliens heard about it",
+   "tr": "Uzaylılar bile duymuş"
+  },
+  "tags": {
+   "en": [
+    "Film",
+    "Finance"
+   ],
+   "tr": [
+    "Film",
+    "Finans"
+   ]
+  },
+  "ai": true,
+  "alt": "A campfire and folding chairs in a night forest, with a UFO beaming light from the starry sky above the trees",
+  "alts": {
+   "uz-cover": "A campfire and folding chairs in a night forest with a UFO above, and the line “Even the aliens heard about it”",
+   "uz-kamp": "Two men laughing by a campfire at night, one of them holding a glowing stick",
+   "uz-kosu": "A man in a bucket hat running through the dark forest and looking back, startled",
+   "uz-ates": "A man smiling by the fire with a glowing stick, then turning to look at a figure in the distance",
+   "uz-view": "A green BtcTurk | Hisse billboard on a rooftop, showing a smiling man in a bucket hat holding a phone with a UFO behind him",
+   "uz-building": "A tall BtcTurk | Hisse billboard on the side of a brick and concrete building",
+   "uz-corner": "A BtcTurk | Hisse billboard on the corner of a classic stone building",
+   "uz-hoarding": "A long BtcTurk | Hisse street hoarding with a man in a bucket hat showing his phone, and a pedestrian walking past",
+   "uz-p1": "Portrait of The Witness, a man in a bucket hat and puffer vest with a startled look",
+   "uz-p2": "Portrait of The Expert, a man in glasses and a dark jacket looking at his phone",
+   "uz-p3": "Portrait of The Friend, a man in an olive fleece smiling at the camera"
+  },
+  "hero": [
+   "uz-cover"
+  ],
+  "heroFit": {
+   "ratio": "2.35 / 1",
+   "pos": "50% 42%"
+  },
+  "desc": {
+   "en": [
+    "A real-time, fully AI-generated film for BtcTurk | Hisse.",
+    "The week UFO sightings took over the US news cycle, we told a campfire story about three friends, a strange light in the sky and visitors who didn’t come for humanity. They came for the $0.50 commission on US stocks."
+   ],
+   "tr": [
+    "BtcTurk | Hisse için gerçek zamanlı ve tamamen yapay zekâ ile üretilmiş bir film.",
+    "ABD gündemi UFO haberleriyle çalkalandığı hafta bir kamp ateşi hikâyesi anlattık. Hikâyede üç arkadaş, gökyüzünde tuhaf bir ışık ve insanlık için gelmemiş ziyaretçiler var. Onlar ABD hisselerinde 0,50 $’dan başlayan komisyon için gelmişti."
+   ]
+  },
+  "meta": [
+   [
+    "client",
+    "BtcTurk | Hisse"
+   ],
+   [
+    "field",
+    {
+     "en": "Ad film",
+     "tr": "Reklam filmi"
+    }
+   ],
+   [
+    "industry",
+    {
+     "en": "Finance",
+     "tr": "Finans"
+    }
+   ]
+  ],
+  "blocks": [
+   {
+    "t": "player",
+    "id": "aho27-6b19I",
+    "thumb": "uz-yt",
+    "title": "Even the aliens heard about it"
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "The message",
+     "tr": "Mesaj"
+    },
+    "body": {
+     "en": [],
+     "tr": []
+    },
+    "stats": [
+     {
+      "n": {
+       "en": "$0.50",
+       "tr": "0,50 $"
+      },
+      "l": {
+       "en": "Per US stock trade",
+       "tr": "ABD hissesi işlem başına"
+      }
+     }
+    ],
+    "closing": {
+     "en": "That’s where it starts.",
+     "tr": "Her şey burada başlıyor."
+    }
+   },
+   {
+    "t": "text",
+    "label": {
+     "en": "Insight",
+     "tr": "İçgörü"
+    },
+    "body": {
+     "en": [
+      "Low fees are hard to make exciting. Saying them louder doesn’t help."
+     ],
+     "tr": [
+      "Düşük komisyonu heyecanlı göstermek zor. Daha yüksek sesle söylemek de işe yaramıyor."
+     ]
+    }
+   },
+   {
+    "t": "text",
+    "label": {
+     "en": "Idea",
+     "tr": "Fikir"
+    },
+    "body": {
+     "en": [
+      "So we let someone from very far away say it. News of a $0.50 commission travels fast, all the way to other planets."
+     ],
+     "tr": [
+      "Biz de bunu çok uzaklardan biri söylesin istedik. 0,50 $ komisyon haberi hızlı yayılıyor, başka gezegenlere bile ulaşıyor."
+     ]
+    }
+   },
+   {
+    "t": "text",
+    "label": {
+     "en": "Execution",
+     "tr": "Uygulama"
+    },
+    "body": {
+     "en": [
+      "Every face, forest and frame is AI-generated. No set, no cast, no camera. Edited and graded in After Effects."
+     ],
+     "tr": [
+      "Her yüz, orman ve kare yapay zekâ ile üretildi. Set yok, oyuncu yok, kamera yok. Kurgu ve renk düzenlemesi After Effects’te yapıldı."
+     ]
+    }
+   },
+   {
+    "t": "statement",
+    "text": {
+     "en": "Made while the sky was still trending.",
+     "tr": "Gökyüzü hâlâ gündemdeyken üretildi."
+    }
+   },
+   {
+    "t": "text",
+    "label": {
+     "en": "Real-time",
+     "tr": "Gerçek zamanlı"
+    },
+    "body": {
+     "en": [
+      "UFO talk was all over the US. We wrote, generated and finished the film in one day, while the topic was still hot."
+     ],
+     "tr": [
+      "ABD’de UFO konuşuluyordu. Filmi konu hâlâ sıcakken, bir günde yazdık, ürettik ve bitirdik."
+     ]
+    }
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "Nobody here exists.",
+     "tr": "Buradakilerin hiçbiri gerçek değil."
+    },
+    "body": {
+     "en": [
+      "Three characters, built and locked in studio light before a single scene was generated."
+     ],
+     "tr": [
+      "Tek bir sahne üretilmeden önce stüdyo ışığında kurulup sabitlenen üç karakter."
+     ]
+    }
+   },
+   {
+    "t": "trio",
+    "imgs": [
+     "uz-p1",
+     "uz-p2",
+     "uz-p3"
+    ],
+    "caps": [
+     {
+      "en": "The Witness",
+      "tr": "Görgü Tanığı"
+     },
+     {
+      "en": "The Expert",
+      "tr": "Uzman"
+     },
+     {
+      "en": "The Friend",
+      "tr": "Arkadaş"
+     }
+    ]
+   },
+   {
+    "t": "jgrid",
+    "rows": [
+     [
+      "uz-kamp"
+     ],
+     [
+      "uz-kosu",
+      "uz-ates"
+     ]
+    ]
+   },
+   {
+    "t": "bleed",
+    "img": "uz-view"
+   },
+   {
+    "t": "pair",
+    "imgs": [
+     "uz-building",
+     "uz-corner"
+    ]
+   },
+   {
+    "t": "bleed",
+    "img": "uz-hoarding"
+   }
+  ],
+  "awards": [],
+  "links": [],
+  "layout": "story",
+  "preview": "uz-kamp"
  },
  {
   "slug": "hayat-sana-maximum",
