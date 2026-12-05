@@ -1519,8 +1519,8 @@ const PROJECTS = [
  {
   "slug": "btcturk-hisse-uzaylilar-bile-duymus",
   "cover": "uz-thumb",
-  "title": "BtcTurk | Hisse — Uzaylılar Bile Duymuş",
-  "upper": "BTCTURK | HİSSE — UZAYLILAR BİLE DUYMUŞ",
+  "title": "BtcTurk | Hisse — Even the Aliens Heard About It",
+  "upper": "BTCTURK | HİSSE — EVEN THE ALIENS HEARD ABOUT IT",
   "client": "BtcTurk | Hisse",
   "tagline": {
    "en": "Even the aliens heard about the $0.50 commission",
