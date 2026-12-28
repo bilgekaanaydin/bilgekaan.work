@@ -147,7 +147,28 @@ const IMGS = {
  "uz-hoarding": "assets/img/uz-hoarding.webp",
  "uz-p1": "assets/img/uz-p1.webp",
  "uz-p2": "assets/img/uz-p2.webp",
- "uz-p3": "assets/img/uz-p3.webp"
+ "uz-p3": "assets/img/uz-p3.webp",
+ "kg-thumb": "assets/img/kg-thumb.webp",
+ "kg-cover": "assets/img/kg-cover.webp",
+ "kg-yt": "assets/img/kg-yt.webp",
+ "kg-castle": "assets/img/kg-castle.webp",
+ "kg-blender": "assets/img/kg-blender.webp",
+ "kg-king": "assets/img/kg-king.webp",
+ "kg-advisor": "assets/img/kg-advisor.webp",
+ "kg-king-sheet": "assets/img/kg-king-sheet.webp",
+ "kg-advisor-sheet": "assets/img/kg-advisor-sheet.webp",
+ "kg-coin": "assets/img/kg-coin.webp",
+ "kg-ring": "assets/img/kg-ring.webp",
+ "kg-sceptre": "assets/img/kg-sceptre.webp",
+ "kg-ledger": "assets/img/kg-ledger.webp",
+ "kg-throne": "assets/img/kg-throne.webp",
+ "kg-kv1": "assets/img/kg-kv1.webp",
+ "kg-kv2": "assets/img/kg-kv2.webp",
+ "kg-kv3": "assets/img/kg-kv3.webp",
+ "kg-roof": "assets/img/kg-roof.webp",
+ "kg-building": "assets/img/kg-building.webp",
+ "kg-sequel": "assets/img/kg-sequel.webp",
+ "kg-storyboard": "assets/img/kg-storyboard.webp"
 };
 
 const VIDS = {
@@ -370,10 +391,25 @@ const VIDS = {
   "u": "assets/video/uz-ates.mp4",
   "w": 700,
   "h": 700
+ },
+ "kg-hall": {
+  "u": "assets/video/kg-hall.mp4",
+  "w": 1000,
+  "h": 1000
+ },
+ "kg-gate": {
+  "u": "assets/video/kg-gate.mp4",
+  "w": 1200,
+  "h": 562
+ },
+ "kg-coin-shot": {
+  "u": "assets/video/kg-coin-shot.mp4",
+  "w": 1200,
+  "h": 562
  }
 };
 
-const AR = {"c-maximum": 1.2785, "c-miles": 1.2785, "c-btc-identity": 1.2785, "c-thy": 1.2785, "c-hep": 1.2785, "c-hayat": 1.2785, "c-esra-kurye": 1.2785, "c-esra-yeni": 1.2785, "c-little": 1.2785, "barbie-1": 1.1917, "barbie-2": 1.1917, "barbie-3": 1.1917, "barbie-p1": 0.6859, "barbie-p2": 0.6859, "barbie-p3": 0.6859, "yt-us": 1.7771, "yt-asli": 1.7778, "yt-hisse2": 1.7771, "yt-kripto": 1.7771, "yt-tff": 1.7771, "yt-pizza": 1.7771, "yt-milli": 1.7771, "yhumb": 1.25, "lg-thumb": 1.25, "kr-thumb": 1.25, "hs-thumb": 1.2415, "sok-thumb": 1.25, "yt-sok1": 2.0036, "yt-sok2": 2.1695, "yt-detective": 1.7771, "milli-cover": 1.7766, "asli-thumb": 1.25, "hisse2-1": 1.7778, "hisse2-2": 1.7778, "hisse2-3": 1.7778, "hisse2-4": 1.7778, "asli-1": 1.7778, "asli-2": 1.7778, "asli-3": 1.7778, "asli-4": 1.9124, "fire-1": 1.9512, "fire-2": 1.875, "fire-3": 1.875, "fire-4": 1.7778, "ul-thumb": 1.25, "ul-01": 1.6151, "ul-02": 1.6151, "ul-03": 1.6151, "ul-04": 1.6151, "ul-05": 1.6151, "ul-06": 1.6151, "ul-07": 1.6151, "ul-08": 1.6151, "ul-09": 1.6151, "ul-10": 1.6151, "ul-11": 1.6151, "ul-12": 1.6151, "en-thumb": 1.25, "en-22": 1.7778, "en-kapak": 1.7778, "en-2024": 1.7778, "en-stake": 1.7778, "en-history": 1.7778, "en-highl": 1.7778, "en-fin": 1.7778, "en-toc": 1.7778, "en-palette": 1.7778, "en-type": 1.7778, "mx-m1": 1.5007, "mx-m2": 1.3333, "mx-m3": 1.3333, "mx-m4": 1.3333, "mx-m5": 1.7778, "mx-m6": 1.7778, "mx-m7": 0.6667, "mx-m8": 0.9401, "mx-m9": 0.7306, "mx-m10": 2.5135, "mx-m11": 2.0408, "kr-m2": 1.5007, "kr-m3": 1.3333, "kr-m4": 1.3333, "kr-m5": 1.3333, "kr-m6": 1.7778, "kr-hoard": 2.0408, "mi-yatay": 1.7766, "mi-dikey": 0.7199, "mi-billboard": 1.7778, "mi-inflight": 2.1341, "mi-bento": 1.0, "mi-afrika": 0.7201, "mi-asya": 0.7201, "mi-avrupa": 0.7201, "mi-avustralya": 0.7201, "mi-guney": 0.7201, "mi-kuzey": 0.7201, "ms-thumb": 1.2415, "sok-barbie-thumb": 1.2415, "mt-cover": 1.2415, "mt-kapak2": 1.7766, "mt-c1": 1.0, "mt-c2": 1.0, "mt-c3": 1.0, "yt-maldives": 1.7778, "sutas-thumb": 1.2415, "yt-sutas": 1.7778, "hs-1": 1.7778, "hs-2": 1.3333, "hs-3": 1.7778, "hp-k1": 1.7316, "hp-k2": 1.7316, "hp-k3": 1.7316, "ek-banner": 4.7244, "ek-mock": 1.3333, "ey-1": 1.7778, "ey-m1": 1.3333, "ey-m2": 1.3333, "ey-banner": 4.7244, "yt-thy": 1.8182, "yt-hep": 1.7778, "yt-eyeni": 1.7778, "yt-ekurye": 1.7778, "yt-hayat": 1.6861, "mi-poster": 1.7778, "yt-miles": 1.7778, "pc-thumb": 1.5, "pc-gorsel": 1.5007, "pc-kv1": 1.7771, "pc-kv2": 1.7771, "pc-kv3": 1.7771, "pc-ab1": 1.7771, "pc-ab2": 1.7771, "pc-story": 0.5624, "pc-story1": 0.5624, "pc-case4": 1.7778, "pc-case5": 1.7778, "pc-case6": 1.7778, "pc-case7": 1.5209, "kk-dikey": 0.72, "kk-yatay": 1.7766, "kk-thumb": 1.3716, "lg-01": 1.0, "lg-02": 1.0, "lg-03": 1.0, "lg-04": 1.0, "lg-05": 1.0, "lg-06": 1.0, "lg-07": 1.0, "lg-08": 1.0, "lg-09": 1.0, "lg-10": 1.0, "lg-11": 1.0, "lg-12": 1.0, "lg-13": 1.0, "lg-14": 1.0, "mx-case": 1.7778, "mx-logo": 3.0332, "mx-2d": 1.0, "mx-3d": 1.0, "mx-layout": 1.7778, "mx-photo": 2.7468, "mx-color": 2.1333, "mx-font": 1.7778, "kr-intro": 2.397, "kr-logo": 3.8323, "kr-2d": 1.0, "kr-color": 2.3358, "kr-layouts": 1.7778, "kr-font": 2.56, "kr-phone": 1.0, "as-g1": 1.7778, "as-g2": 1.7778, "as-g3": 1.7778, "as-g4": 1.7778, "as-g5": 2.56, "pc-logo4": 2.1333, "mi-loop": 2.4024, "mi-film": 1.7778, "en-loop": 2.3324, "ul-loop": 2.3324, "bb-loop": 2.3324, "hs-g1": 1.7804, "hs-g2": 1.7767, "hp-g1": 2.1739, "hp-g2": 2.1739, "hp-g3": 2.1739, "ek-g1": 1.776, "ek-g2": 1.776, "ey-g1": 1.7778, "ey-g2": 1.7778, "th-g1": 3.8462, "th-g2": 3.8462, "pc-color3": 1.7778, "pc-font2": 1.7778, "pc-icons": 1.7778, "lg-assemble": 1.0, "uz-thumb": 1.2785, "uz-cover": 2.0, "uz-view": 1.5, "uz-building": 1.3333, "uz-corner": 1.3333, "uz-hoarding": 2.0408, "uz-p1": 0.8828, "uz-p2": 0.8828, "uz-p3": 0.8828, "uz-kamp": 2.2222, "uz-kosu": 2.2293, "uz-ates": 1.0};
+const AR = {"c-maximum": 1.2785, "c-miles": 1.2785, "c-btc-identity": 1.2785, "c-thy": 1.2785, "c-hep": 1.2785, "c-hayat": 1.2785, "c-esra-kurye": 1.2785, "c-esra-yeni": 1.2785, "c-little": 1.2785, "barbie-1": 1.1917, "barbie-2": 1.1917, "barbie-3": 1.1917, "barbie-p1": 0.6859, "barbie-p2": 0.6859, "barbie-p3": 0.6859, "yt-us": 1.7771, "yt-asli": 1.7778, "yt-hisse2": 1.7771, "yt-kripto": 1.7771, "yt-tff": 1.7771, "yt-pizza": 1.7771, "yt-milli": 1.7771, "yhumb": 1.25, "lg-thumb": 1.25, "kr-thumb": 1.25, "hs-thumb": 1.2415, "sok-thumb": 1.25, "yt-sok1": 2.0036, "yt-sok2": 2.1695, "yt-detective": 1.7771, "milli-cover": 1.7766, "asli-thumb": 1.25, "hisse2-1": 1.7778, "hisse2-2": 1.7778, "hisse2-3": 1.7778, "hisse2-4": 1.7778, "asli-1": 1.7778, "asli-2": 1.7778, "asli-3": 1.7778, "asli-4": 1.9124, "fire-1": 1.9512, "fire-2": 1.875, "fire-3": 1.875, "fire-4": 1.7778, "ul-thumb": 1.25, "ul-01": 1.6151, "ul-02": 1.6151, "ul-03": 1.6151, "ul-04": 1.6151, "ul-05": 1.6151, "ul-06": 1.6151, "ul-07": 1.6151, "ul-08": 1.6151, "ul-09": 1.6151, "ul-10": 1.6151, "ul-11": 1.6151, "ul-12": 1.6151, "en-thumb": 1.25, "en-22": 1.7778, "en-kapak": 1.7778, "en-2024": 1.7778, "en-stake": 1.7778, "en-history": 1.7778, "en-highl": 1.7778, "en-fin": 1.7778, "en-toc": 1.7778, "en-palette": 1.7778, "en-type": 1.7778, "mx-m1": 1.5007, "mx-m2": 1.3333, "mx-m3": 1.3333, "mx-m4": 1.3333, "mx-m5": 1.7778, "mx-m6": 1.7778, "mx-m7": 0.6667, "mx-m8": 0.9401, "mx-m9": 0.7306, "mx-m10": 2.5135, "mx-m11": 2.0408, "kr-m2": 1.5007, "kr-m3": 1.3333, "kr-m4": 1.3333, "kr-m5": 1.3333, "kr-m6": 1.7778, "kr-hoard": 2.0408, "mi-yatay": 1.7766, "mi-dikey": 0.7199, "mi-billboard": 1.7778, "mi-inflight": 2.1341, "mi-bento": 1.0, "mi-afrika": 0.7201, "mi-asya": 0.7201, "mi-avrupa": 0.7201, "mi-avustralya": 0.7201, "mi-guney": 0.7201, "mi-kuzey": 0.7201, "ms-thumb": 1.2415, "sok-barbie-thumb": 1.2415, "mt-cover": 1.2415, "mt-kapak2": 1.7766, "mt-c1": 1.0, "mt-c2": 1.0, "mt-c3": 1.0, "yt-maldives": 1.7778, "sutas-thumb": 1.2415, "yt-sutas": 1.7778, "hs-1": 1.7778, "hs-2": 1.3333, "hs-3": 1.7778, "hp-k1": 1.7316, "hp-k2": 1.7316, "hp-k3": 1.7316, "ek-banner": 4.7244, "ek-mock": 1.3333, "ey-1": 1.7778, "ey-m1": 1.3333, "ey-m2": 1.3333, "ey-banner": 4.7244, "yt-thy": 1.8182, "yt-hep": 1.7778, "yt-eyeni": 1.7778, "yt-ekurye": 1.7778, "yt-hayat": 1.6861, "mi-poster": 1.7778, "yt-miles": 1.7778, "pc-thumb": 1.5, "pc-gorsel": 1.5007, "pc-kv1": 1.7771, "pc-kv2": 1.7771, "pc-kv3": 1.7771, "pc-ab1": 1.7771, "pc-ab2": 1.7771, "pc-story": 0.5624, "pc-story1": 0.5624, "pc-case4": 1.7778, "pc-case5": 1.7778, "pc-case6": 1.7778, "pc-case7": 1.5209, "kk-dikey": 0.72, "kk-yatay": 1.7766, "kk-thumb": 1.3716, "lg-01": 1.0, "lg-02": 1.0, "lg-03": 1.0, "lg-04": 1.0, "lg-05": 1.0, "lg-06": 1.0, "lg-07": 1.0, "lg-08": 1.0, "lg-09": 1.0, "lg-10": 1.0, "lg-11": 1.0, "lg-12": 1.0, "lg-13": 1.0, "lg-14": 1.0, "mx-case": 1.7778, "mx-logo": 3.0332, "mx-2d": 1.0, "mx-3d": 1.0, "mx-layout": 1.7778, "mx-photo": 2.7468, "mx-color": 2.1333, "mx-font": 1.7778, "kr-intro": 2.397, "kr-logo": 3.8323, "kr-2d": 1.0, "kr-color": 2.3358, "kr-layouts": 1.7778, "kr-font": 2.56, "kr-phone": 1.0, "as-g1": 1.7778, "as-g2": 1.7778, "as-g3": 1.7778, "as-g4": 1.7778, "as-g5": 2.56, "pc-logo4": 2.1333, "mi-loop": 2.4024, "mi-film": 1.7778, "en-loop": 2.3324, "ul-loop": 2.3324, "bb-loop": 2.3324, "hs-g1": 1.7804, "hs-g2": 1.7767, "hp-g1": 2.1739, "hp-g2": 2.1739, "hp-g3": 2.1739, "ek-g1": 1.776, "ek-g2": 1.776, "ey-g1": 1.7778, "ey-g2": 1.7778, "th-g1": 3.8462, "th-g2": 3.8462, "pc-color3": 1.7778, "pc-font2": 1.7778, "pc-icons": 1.7778, "lg-assemble": 1.0, "uz-thumb": 1.2785, "uz-cover": 2.0, "uz-view": 1.5, "uz-building": 1.3333, "uz-corner": 1.3333, "uz-hoarding": 2.0408, "uz-p1": 0.8828, "uz-p2": 0.8828, "uz-p3": 0.8828, "uz-kamp": 2.2222, "uz-kosu": 2.2293, "uz-ates": 1.0, "kg-thumb": 1.3333, "kg-cover": 2.3337, "kg-castle": 1.0, "kg-blender": 1.7787, "kg-king": 1.0, "kg-advisor": 1.0, "kg-king-sheet": 1.7766, "kg-advisor-sheet": 1.7766, "kg-coin": 1.0, "kg-ring": 1.0, "kg-sceptre": 1.0, "kg-ledger": 1.0, "kg-throne": 1.0, "kg-kv1": 0.6748, "kg-kv2": 0.6748, "kg-kv3": 0.6748, "kg-roof": 1.0, "kg-building": 1.0, "kg-sequel": 1.0, "kg-storyboard": 1.7121, "kg-hall": 1.0, "kg-gate": 2.1352, "kg-coin-shot": 2.1352};
 
 const PROJECTS = [
  {
@@ -1201,6 +1237,279 @@ const PROJECTS = [
   "links": [],
   "layout": "story",
   "preview": "pc-logo4"
+ },
+ {
+  "slug": "even-a-king-cant-change-it",
+  "cover": "kg-thumb",
+  "title": {
+   "en": "Bitcoin — Even a King Can’t Change It",
+   "tr": "Bitcoin — Kralı Gelse Değiştiremez"
+  },
+  "upper": {
+   "en": "BITCOIN — EVEN A KING CAN’T CHANGE IT",
+   "tr": "BITCOIN — KRALI GELSE DEĞİŞTİREMEZ"
+  },
+  "tagline": {
+   "en": "A king tries to change Bitcoin by decree",
+   "tr": "Bir kral Bitcoin’i fermanla değiştirmeye çalışıyor"
+  },
+  "heading": {
+   "en": "Money has always answered to a crown",
+   "tr": "Para her zaman bir taca boyun eğdi"
+  },
+  "tags": {
+   "en": [
+    "Film",
+    "Crypto"
+   ],
+   "tr": [
+    "Film",
+    "Kripto"
+   ]
+  },
+  "ai": true,
+  "alt": "A crowned king holding a Bitcoin coin leans out of a gilded portrait frame on a castle wall, with his advisor behind him",
+  "alts": {
+   "kg-cover": "A king holding a Bitcoin coin and his advisor in a gilded frame on a castle wall, with the title “Even a king can’t change it”",
+   "kg-gate": "The castle gate shot turning from a plain 3D scene into the final film frame as a rider approaches",
+   "kg-hall": "The advisor bowing in the throne hall, turning from a 3D model into the final film frame",
+   "kg-coin-shot": "The advisor holding up a Bitcoin coin, turning from a 3D model into the final film frame",
+   "kg-castle": "The finished castle gate with stone towers, red lion banners and a cobbled path",
+   "kg-blender": "The throne hall split in two, the plain Blender set on the left and the finished hall on the right",
+   "kg-king": "Close-up of the king with a gold crown, grey beard and ermine collar",
+   "kg-advisor": "Close-up of the advisor with round glasses, a moustache and a brown hooded robe",
+   "kg-king-sheet": "Reference sheet of the king with close-up, profile and full body views",
+   "kg-advisor-sheet": "Reference sheet of the advisor with close-up, profile and full body views",
+   "kg-coin": "Two sides of the gold coin, a crown on one and the Bitcoin symbol on the other",
+   "kg-ring": "A gold ring shaped like a lion’s head",
+   "kg-sceptre": "The top of the king’s sceptre with a fleur-de-lis and green stones",
+   "kg-ledger": "An open handwritten ledger with a quill and an inkwell",
+   "kg-throne": "The armrest of a red velvet throne carved as a golden lion’s head",
+   "kg-kv1": "Poster with the king and his advisor leaning out of a gilded frame, titled “Even a king can’t change it”",
+   "kg-kv2": "Poster with the king and his advisor inside a castle hall, titled “Even a king can’t change it”",
+   "kg-kv3": "Poster with the king and his advisor on a moor with a castle behind them, titled “Even a king can’t change it”",
+   "kg-roof": "Mockup of the key visual on a rooftop billboard",
+   "kg-building": "Mockup of the key visual on the front of a corner building",
+   "kg-sequel": "A dark dungeon cell with chains on the wall and the title “Even a king can’t copy it”",
+   "kg-storyboard": "Twelve storyboard frames of the king visiting a forger in the dungeon with a Bitcoin coin"
+  },
+  "hero": [
+   "kg-cover"
+  ],
+  "heroFit": {
+   "ratio": "2000 / 857",
+   "pos": "50% 50%"
+  },
+  "desc": {
+   "en": [
+    "The king in our film tries to change Bitcoin by decree. He can’t. Its rules aren’t in any one ruler’s hands.",
+    "A 33-second film, the first in a series. Kralı Gelse Değiştiremez is Turkish for “even a king can’t change it.”"
+   ],
+   "tr": [
+    "Filmimizdeki kral Bitcoin’i fermanla değiştirmeye çalışıyor ama başaramıyor. Çünkü Bitcoin’in kuralları tek bir hükümdarın elinde değil.",
+    "33 saniye süren film, bir serinin ilk bölümü."
+   ]
+  },
+  "meta": [
+   [
+    "brand",
+    "Bitcoin"
+   ],
+   [
+    "field",
+    {
+     "en": "Ad film & key visuals",
+     "tr": "Reklam filmi ve ana görseller"
+    }
+   ],
+   [
+    "format",
+    {
+     "en": "Self-initiated concept",
+     "tr": "Bağımsız konsept çalışma"
+    }
+   ]
+  ],
+  "note": {
+   "en": "A self-initiated concept made for Bitcoin. It was not released by a brand.",
+   "tr": "Bitcoin için kendi inisiyatifimizle hazırladığımız bir konsept çalışma. Bir marka tarafından yayınlanmadı."
+  },
+  "blocks": [
+   {
+    "t": "player",
+    "id": "tKuM0XRO5Lw",
+    "thumb": "kg-yt",
+    "title": "Kralı Gelse Değiştiremez"
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "Every shot started in 3D",
+     "tr": "Her plan 3D’de başladı"
+    },
+    "body": {
+     "en": [
+      "We blocked out the set, the camera and the actors in Blender. The film sits right on top, shot for shot."
+     ],
+     "tr": [
+      "Seti, kamerayı ve oyuncuları önce Blender’da yerleştirdik. Filmi de plan plan bunun üzerine kurduk."
+     ]
+    }
+   },
+   {
+    "t": "jgrid",
+    "rows": [
+     [
+      "kg-gate"
+     ],
+     [
+      "kg-hall",
+      "kg-coin-shot"
+     ]
+    ]
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "We built the castle first",
+     "tr": "Önce kaleyi inşa ettik"
+    },
+    "body": {
+     "en": [
+      "Every location starts as a plain 3D set in Blender. Then AI covers it like a texture with stone, velvet and candlelight."
+     ],
+     "tr": [
+      "Her mekân Blender’da sade bir 3D set olarak başlıyor. Sonra yapay zekâ bu seti taş, kadife ve mum ışığıyla bir doku gibi kaplıyor."
+     ]
+    }
+   },
+   {
+    "t": "jgrid",
+    "rows": [
+     [
+      "kg-castle",
+      "kg-blender"
+     ]
+    ]
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "Same faces in every shot",
+     "tr": "Her planda aynı yüzler"
+    },
+    "body": {
+     "en": [
+      "Each character has a reference sheet with close-up, profile and full body views."
+     ],
+     "tr": [
+      "Her karakterin yakın plan, profil ve boydan görünümlerini gösteren bir referans sayfası var."
+     ]
+    }
+   },
+   {
+    "t": "jgrid",
+    "rows": [
+     [
+      "kg-king",
+      "kg-advisor"
+     ],
+     [
+      "kg-king-sheet",
+      "kg-advisor-sheet"
+     ]
+    ]
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "Even the coin has its own sheet",
+     "tr": "Sikkenin bile kendi sayfası var"
+    },
+    "body": {
+     "en": [
+      "So do the ring, the sceptre, the ledger and the throne. That keeps them the same from cut to cut."
+     ],
+     "tr": [
+      "Yüzüğün, asanın, defterin ve tahtın da birer sayfası var. Bu sayede hepsi her planda aynı görünüyor."
+     ]
+    }
+   },
+   {
+    "t": "jgrid",
+    "rows": [
+     [
+      "kg-coin",
+      "kg-ring"
+     ],
+     [
+      "kg-sceptre",
+      "kg-ledger",
+      "kg-throne"
+     ]
+    ]
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "Key visuals",
+     "tr": "Ana görseller"
+    },
+    "body": {
+     "en": [
+      "The visuals to be used in the campaign."
+     ],
+     "tr": [
+      "Kampanyalarda kullanılacak görseller."
+     ]
+    }
+   },
+   {
+    "t": "trio",
+    "imgs": [
+     "kg-kv1",
+     "kg-kv2",
+     "kg-kv3"
+    ]
+   },
+   {
+    "t": "pair",
+    "imgs": [
+     "kg-roof",
+     "kg-building"
+    ]
+   },
+   {
+    "t": "sec",
+    "h": {
+     "en": "The king returns",
+     "tr": "Kral geri dönüyor"
+    },
+    "body": {
+     "en": [
+      "Kralı Gelse is a series, and this is the sequel. Kralı Gelse Kopyalayamaz means “even a king can’t copy it.”",
+      "The king offers his best forger freedom for one fake coin. The forger bites the real one and locks himself back in his cell."
+     ],
+     "tr": [
+      "Kralı Gelse bir seri. Devam filminin adı Kralı Gelse Kopyalayamaz.",
+      "Kral, en iyi kalpazanına tek bir sahte sikke karşılığında özgürlük vadediyor. Kalpazan gerçek sikkeyi ısırıyor ve kendini tekrar hücresine kilitliyor."
+     ]
+    }
+   },
+   {
+    "t": "jgrid",
+    "rows": [
+     [
+      "kg-sequel",
+      "kg-storyboard"
+     ]
+    ]
+   }
+  ],
+  "awards": [],
+  "links": [],
+  "layout": "story",
+  "preview": "kg-coin-shot"
  },
  {
   "slug": "ultrand-t08-catalog",

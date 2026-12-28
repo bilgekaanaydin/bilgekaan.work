@@ -234,7 +234,7 @@ function cardHTML(p) {
   const prev = pv ? `<video class="vid card-vid" data-src="${VIDS[p.preview].u}" style="object-position:${p.previewPos || '50% 50%'}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>` : '';
   return `<a class="card" href="#${p.slug}">
     <div class="img"><img src="${IMGS[p.cover]}" alt="${esc(p.alt)}" style="object-position:${p.pos || '50% 50%'}" loading="lazy" decoding="async">${prev}${badges}</div>
-    <div class="row"><h3>${esc(p.upper)}</h3><span class="tags">${esc(U(tx(p.tags).join(', ')))}</span></div>
+    <div class="row"><h3>${esc(tx(p.upper))}</h3><span class="tags">${esc(U(tx(p.tags).join(', ')))}</span></div>
     <p>${esc(tx(p.tagline))}</p>
   </a>`;
 }
@@ -254,8 +254,8 @@ function pagerHTML(p) {
   const prev = PROJECTS[(i - 1 + PROJECTS.length) % PROJECTS.length];
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   return `<nav class="pager" aria-label="More projects">
-      <a href="#${prev.slug}"><small>${esc(U(t('prev')))}</small><span>${esc(prev.upper)}</span></a>
-      <a href="#${next.slug}"><small>${esc(U(t('next')))}</small><span>${esc(next.upper)}</span></a>
+      <a href="#${prev.slug}"><small>${esc(U(t('prev')))}</small><span>${esc(tx(prev.upper))}</span></a>
+      <a href="#${next.slug}"><small>${esc(U(t('next')))}</small><span>${esc(tx(next.upper))}</span></a>
     </nav>`;
 }
 
@@ -277,7 +277,7 @@ function splitView(p) {
       <div class="media"><img src="${IMGS[p.cover]}" alt="${esc(p.alt)}" decoding="async"></div>
       <div class="text">
         <a class="back" href="#work">${esc(U(t('all')))}</a>
-        <h1>${esc(p.upper)}</h1>
+        <h1>${esc(tx(p.upper))}</h1>
         <p class="sub">${esc(tx(p.tagline))}</p>
         <div class="body">${tx(p.desc).map(x => `<p>${esc(x)}</p>`).join('')}</div>
         <dl class="meta">${meta.map(m => `<dt>${m[0]}</dt><dd>${m[1]}</dd>`).join('')}${aw}</dl>
@@ -334,7 +334,7 @@ function storyView(p) {
       <a class="back" href="#work">${esc(U(t('all')))}</a>
       ${hero}
       <section class="intro">
-        <div><h1 class="name">${esc(p.upper)}${p.client ? `<span class="client">${esc(U(p.client))}</span>` : ''}</h1></div>
+        <div><h1 class="name">${esc(tx(p.upper))}${p.client ? `<span class="client">${esc(U(p.client))}</span>` : ''}</h1></div>
         <div class="copy">
           <h2>${esc(U(tx(p.heading)))}</h2>
           ${tx(p.desc).map(x => `<p>${esc(x)}</p>`).join('')}
@@ -403,7 +403,7 @@ function render(keep) {
   const p = PROJECTS.find(x => x.slug === key);
   let view = 'work';
   if (player.classList.contains('open')) closePlayer();
-  if (p) { (p.layout === 'story' ? storyView : splitView)(p); document.title = `${p.title} — Bilge Kaan`; }
+  if (p) { (p.layout === 'story' ? storyView : splitView)(p); document.title = `${tx(p.title)} — Bilge Kaan`; }
   else if (key === 'about') { aboutView(); view = 'about'; document.title = `${t('about')} — Bilge Kaan`; }
   else if (key === 'contact') { contactView(); view = 'contact'; document.title = `${t('contact')} — Bilge Kaan`; }
   else { workView(); document.title = 'Bilge Kaan — Senior Art Director'; }
